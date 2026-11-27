@@ -62,7 +62,7 @@ try {
 try {
   jalankanTugas(printerSederhana, "cetak", "Laporan.pdf");
 } catch (error) {
-  console.log("[GAGAL] " + error.message);
+  console.log("[GAGALL] " + error.message);
 }
 
 try {
