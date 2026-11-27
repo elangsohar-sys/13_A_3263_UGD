@@ -62,7 +62,7 @@ console.log("=== ORDER NOTIFICATION SERVICE ===");
 let layanan;
 
 try {
-  const email = new EmailNotifier("Email_XXXX");
+  const email = new EmailNotifier("Email_3263");
   layanan = new LayananPesanan(email);
   layanan.buatPesanan("PSN-01", "budi@mail.com");
 } catch (error) {
@@ -70,7 +70,7 @@ try {
 }
 
 try {
-  const wa = new WhatsAppNotifier("WhatsApp_XXXX");
+  const wa = new WhatsAppNotifier("WhatsApp_3263");
   layanan.gantiPengirim(wa);
   layanan.buatPesanan("PSN-02", "081234567890");
 } catch (error) {
@@ -78,7 +78,7 @@ try {
 }
 
 try {
-  const pager = new PagerRusak("Pager_XXXX");
+  const pager = new PagerRusak("Pager_3263");
   layanan.gantiPengirim(pager);
   layanan.buatPesanan("PSN-03", "pager-01");
 } catch (error) {
